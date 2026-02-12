@@ -1,0 +1,39 @@
+# --- Unity Folders to Ignore ---
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# --- Memory and Crash Dumps ---
+/[Mm]emoryCaptures/
+
+# --- Asset meta data (Don't ignore unless the asset is also ignored) ---
+!/[Aa]ssets/**/*.meta
+
+# --- Visual Studio & IDE files ---
+.vs/
+.gradle/
+ExportedObj/
+.consulo/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svclog
+*.pdb
+*.opendb
+*.IDB
+*.VC.db
+
+# --- OS generated files ---
+.DS_Store
+Thumbs.db
